@@ -1,0 +1,21 @@
+.main {
+    padding: 50px;
+    margin-bottom: 10px;
+    border-radius: 15px; 
+    border: 2px solid black;
+}
+.resultado {
+    background-color: bisque;
+    position: relative;
+    
+}
+@keyframes myAnimation {
+  0%   {background-color:red; left:0px; top:0px;}
+  50%  {background-color:yellow; left:100px; top:0px;}
+  100% {background-color:red; left:0px; top:0px;}
+}
+@keyframes my_nega {
+  0%   {background-color:rgb(68, 116, 229); left:0px; top:0px;}
+  50%  {background-color:rgb(31, 242, 87); left:100px; top:0px;}
+  100% {background-color:rgb(44, 97, 255); left:0px; top:0px;}
+}
